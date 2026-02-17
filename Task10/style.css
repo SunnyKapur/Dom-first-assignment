@@ -1,0 +1,49 @@
+* {
+     margin: 0;
+     padding:0;
+     box-sizing: border-box;
+     font-family: 'helvetica neue';
+}
+html,
+body {
+     height:100%;
+     width:100%;
+}
+.circle{
+     display: flex;
+}
+
+.red{
+     height: 200px;
+     width: 200px;
+     border: 2px solid black;
+     border-radius: 50%;
+}
+.yellow{
+     border-radius: 50%;
+     height: 200px;
+     width: 200px;
+     border: 2px solid black;
+}
+.green{
+     border-radius: 50%;
+     height: 200px;
+     width: 200px;
+     border: 2px solid black;
+}
+
+button{
+     margin-top: 30px;
+     padding: 10px 25px;
+     border: none;
+     background-color: lightseagreen;
+     color: white;
+     font-weight: 900;
+     font-size: 20px;
+}
+
+
+.center{
+     margin-left: 40%;
+     margin-top: 10%;
+}
